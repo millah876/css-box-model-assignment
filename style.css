@@ -1,0 +1,111 @@
+/* ===== CSS Basics & Box Model Demonstration ===== */
+
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header */
+.site-header {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 1.5em 0;
+}
+
+.navigation a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navigation a:hover {
+  text-decoration: underline;
+}
+
+/* Main Content */
+main {
+  max-width: 900px;
+  margin: 2em auto;
+  padding: 1em;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Section Styles */
+section {
+  margin-bottom: 2em;
+}
+
+h2 {
+  color: #004080;
+  border-bottom: 2px solid #004080;
+  padding-bottom: 0.3em;
+}
+
+/* Box Model Demonstration */
+.box-example {
+  background-color: #e6f0ff;
+  border: 3px solid #004080;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+}
+
+.box-example p {
+  margin: 0;
+  text-align: center;
+}
+
+/* Card Layout */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background-color: #fdfdfd;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  width: calc(50% - 20px);
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+button {
+  background-color: #004080;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0066cc;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: 2em;
+}
+
+/* Box Model Visualization Tip
+   - margin: space outside the element
+   - border: element's visible edge
+   - padding: space between border and content */
