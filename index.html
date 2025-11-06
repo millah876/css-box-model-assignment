@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Basics & Box Model Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Welcome to My CSS Basics Page</h1>
+    <nav class="navigation">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Introduction to CSS</h2>
+      <p>
+        CSS (Cascading Style Sheets) is used to style and layout web pages—controlling colors, fonts, spacing, and more. 
+        It allows web developers to separate content (HTML) from design (CSS).
+      </p>
+    </section>
+
+    <section class="box-model-demo">
+      <h2>The CSS Box Model</h2>
+      <p>
+        Every element on a webpage is treated as a box. The box model consists of <strong>content</strong>, 
+        <strong>padding</strong>, <strong>border</strong>, and <strong>margin</strong>. 
+        Adjusting these values changes how elements are spaced and sized.
+      </p>
+
+      <div class="box-example">
+        <p>This box demonstrates margin, border, and padding.</p>
+      </div>
+    </section>
+
+    <section class="cards">
+      <h2>Styled Content Cards</h2>
+      <div class="card">
+        <h3>Card One</h3>
+        <p>This card demonstrates consistent padding, margin, and border-radius styling.</p>
+        <button>Read More</button>
+      </div>
+
+      <div class="card">
+        <h3>Card Two</h3>
+        <p>Each card has its own box, separated by margin and styled with background color and shadow.</p>
+        <button>Read More</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 CSS Assignment Demo | Designed by Student</p>
+  </footer>
+
+</body>
+</html>
